@@ -12,3 +12,5 @@ Consisting of:
 - 10 voices of polyphony in a single core.
 - Patches editable in txt files.
 - All parameters controlled by midi cc, no UI.
+
+Many thanks to Cirle, MiniDexed and Mt32pi...code here and there is borrowed from you. Now I don't have time to credit in detail the project...but again, thanks a LOT!!!
