@@ -6,6 +6,7 @@ Consisting of:
 - Noise Generator
 - Lfo with Saw, Square and Triangle output. Mix control adds noise. Pitch, Pulse width and cutoff destination.
 - Simple 4 pole resonant low pass filter with keyboard tracking.
+- Polymod with Filter envelope and Osc 2 input. Osc 1 pitch, Pulse width and filter cutoff as destinations. 
 - Two exponential ADSR envelopes.
 - Unison mode, glide control, unison detune control.
 - 10 voices of polyphony in a single core.
